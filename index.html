@@ -36,6 +36,18 @@
   }
   .txt{ max-width:320px; text-align:center; }
 
+  /* 首屏左上角：收件人 */
+  .to-line{
+    position:absolute;
+    top:calc(30px + env(safe-area-inset-top));
+    left:0; right:0;
+    display:flex; align-items:center; gap:12px;
+    padding:0 34px;
+    font-size:10.5px; letter-spacing:4px;
+    color:var(--fg2, rgba(58,43,46,.45));
+  }
+  .to-line i{ display:block; width:22px; height:1px; background:currentColor; opacity:.5; }
+
   h2{
     font-family:"Songti SC","STSong","SimSun",serif;
     font-weight:600; font-size:27px; line-height:1.95; letter-spacing:2.5px;
@@ -181,6 +193,7 @@
 <main id="main">
 
   <section class="s" data-i="0">
+    <div class="to-line up"><i></i>致　吴柯影</div>
     <div class="txt">
       <h2 class="up">你一进门，<br>房间的温度就变了。</h2>
       <p class="up d1">所有人都先被你照顾到，除了你自己。</p>
